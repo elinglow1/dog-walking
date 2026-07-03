@@ -18,7 +18,11 @@ const photoMap = {
     'person-holding-cat-cozy-home':
         'https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=1400&q=80',
     'woman-kissing-dog-portrait-warm':
-        'https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1400&q=80'
+        'https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1400&q=80',
+    'parrot-aviary-portrait':
+        'https://images.unsplash.com/photo-1591608971362-f08b2a75731a?auto=format&fit=crop&w=1400&q=80',
+    'reptile-exotic-portrait':
+        'https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1400&q=80'
 };
 
 document.querySelectorAll('[data-img]').forEach(el => {

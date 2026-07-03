@@ -892,6 +892,59 @@ em { font-style: italic; font-weight: 500; color: var(--brass); }
 .back-to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
 .back-to-top:hover { background: var(--brass); color: var(--cream); }
 
+/* ===== WhatsApp floating button ===== */
+.whatsapp-fab {
+    position: fixed;
+    bottom: 94px; right: 34px;
+    width: 56px; height: 56px;
+    background: #25D366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px -6px rgba(37, 211, 102, 0.55);
+    z-index: 999;
+    transition: transform 0.3s ease, background 0.3s ease;
+    animation: waPulse 2.6s infinite;
+}
+.whatsapp-fab:hover {
+    transform: scale(1.08);
+    background: #1ebe5d;
+}
+.whatsapp-fab svg { width: 30px; height: 30px; }
+@keyframes waPulse {
+    0%, 100% { box-shadow: 0 8px 24px -6px rgba(37,211,102,.55), 0 0 0 0 rgba(37,211,102,.4); }
+    50%      { box-shadow: 0 8px 24px -6px rgba(37,211,102,.55), 0 0 0 14px rgba(37,211,102,0); }
+}
+
+/* WhatsApp CTA in enquiry aside */
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 26px;
+    padding: 15px 34px;
+    background: #25D366;
+    color: #fff;
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: none;
+    transition: all 0.3s ease;
+}
+.btn-whatsapp:hover {
+    background: #1ebe5d;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px -10px rgba(37,211,102,.6);
+}
+@media (max-width: 720px) {
+    .whatsapp-fab { bottom: 84px; right: 24px; width: 52px; height: 52px; }
+    .whatsapp-fab svg { width: 27px; height: 27px; }
+}
+
 /* ===== Reveal animation ===== */
 .reveal {
     opacity: 0;
